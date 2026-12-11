@@ -10,7 +10,10 @@ other machines for execution. Use local-build-queue run -- COMMAND for commands
 that compile. Give this checkout its own build directory and Cargo target.
 
 Use the nvrxq GitHub identity when publishing. New releases go to this
-repository; the official catalog lives in alexandrie-dev/ah-plugins, in
-marketplace-v2.json on the marketplace branch. The catalog pins a full commit
-SHA and the SHA-256 of the committed manifest, plus permissions and previous
-manifest digests. Never change the bytes of a published version.
+repository. Official discovery enumerates alexandrie-dev repositories with the
+atelier-plugin topic and reads marketplace.json on each default branch. The
+publication pins a full commit SHA, the manifest SHA-256, permissions and prior
+digests. Use scripts/publish-plugin.py from an Atelier checkout to prepare this
+repository's marketplace.json after committing and testing runtime files. Commit
+and push the publication, then add the topic. No central catalog edit or Atelier
+rebuild is needed for publishing new plugins. Never change published bytes.

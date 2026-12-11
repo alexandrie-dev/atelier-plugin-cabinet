@@ -12,4 +12,8 @@ The report tests verify full-page preview bounds and archive navigation, draft p
 
 After changing the plugin source, run `npm run build` and commit the regenerated `dist/ui.js` and `hoh-package.json`. `npm test` checks the TypeScript source and verifies the bundle and its SHA-256 digest before opening the plugin in Chromium.
 
-For a Marketplace update, set `repository` to `alexandrie-dev/atelier-plugin-cabinet` and pin the reviewed commit from this repository in the Cabinet entry in [`marketplace-v2.json`](https://github.com/alexandrie-dev/ah-plugins/blob/marketplace/marketplace-v2.json). The catalog records the package digest separately from the bundle digest in `hoh-package.json`. Keep the replaced catalog digest and existing supported update digests in `previousDigests` so earlier installations can update. Cabinet 0.0.6 uses the same permissions as 0.0.5.
+For a Marketplace update, prepare this repository's own [marketplace.json](../marketplace.json)
+with scripts/publish-plugin.py from an Atelier checkout after committing the checked
+runtime files. Push the publication and keep the atelier-plugin topic enabled.
+The publication retains previousDigests so existing installations can update.
+No central catalog edit or Atelier rebuild is needed.

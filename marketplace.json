@@ -1,0 +1,20 @@
+{
+  "id": "cabinet",
+  "name": "Cabinet",
+  "description": "An executive workspace for tracking projects and working with your AI secretary.",
+  "version": "0.0.6",
+  "commit": "770042e075101fa7a44e0f5bdb500f6a62ecc7ed",
+  "digest": "sha256:17018e2bfa6a478f94e07d803bf4524939cf2e66f58d7c1b4c2ec8224a5a44c6",
+  "permissions": [
+    "page",
+    "secretaryChat",
+    "storage",
+    "reportPreview"
+  ],
+  "previousDigests": [
+    "sha256:225a7adfacbf38e4dfba77e85ccbd11e134e3389d201c9914d0e600a996e1e9a",
+    "sha256:8e9c9719be4c1139a9a4a37dbe0dbdef8629bcac5648f06bfabb41cddd529264",
+    "sha256:d79053dab0bca62bab2069621323bdc344a005cdca0b1f62db436e7fb6fdbd9f"
+  ],
+  "repository": "alexandrie-dev/atelier-plugin-cabinet"
+}

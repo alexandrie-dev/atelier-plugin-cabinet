@@ -21,3 +21,11 @@
 Установите Cabinet из Marketplace. Для установки из локального checkout скопируйте `hoh-package.json` и `dist/ui.js` в отдельную папку `cabinet` и выберите её через **Plugins → External UI plugins → Install from folder**. Пакету нужен Workspace UI SDK v6 с поддержкой `reportPreview` для просмотра HTML. Он объявляет разрешения `page`, `secretaryChat`, `storage` и `reportPreview`.
 
 Инструкции по сборке и проверке пакета приведены в [руководстве по тестам](tests/README.md).
+
+## Independent publication
+
+This repository publishes its own release pointer in [marketplace.json](marketplace.json).
+Atelier discovers it through the alexandrie-dev organization and the atelier-plugin
+repository topic. After committing and checking runtime files locally, use
+`scripts/publish-plugin.py` from an Atelier checkout to prepare the next publication,
+then commit and push it here. No central catalog or bundled list needs updating.
