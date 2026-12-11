@@ -18,6 +18,6 @@
 
 ## Установка
 
-Установите Cabinet из Marketplace. Для установки из папки выберите каталог `cabinet` с `hoh-package.json` и `dist/ui.js` через **Plugins → External UI plugins → Install from folder**. Пакету нужен Workspace UI SDK v6 с поддержкой `reportPreview` для просмотра HTML. Он объявляет разрешения `page`, `secretaryChat`, `storage` и `reportPreview`.
+Установите Cabinet из Marketplace. Для установки из локального checkout скопируйте `hoh-package.json` и `dist/ui.js` в отдельную папку `cabinet` и выберите её через **Plugins → External UI plugins → Install from folder**. Пакету нужен Workspace UI SDK v6 с поддержкой `reportPreview` для просмотра HTML. Он объявляет разрешения `page`, `secretaryChat`, `storage` и `reportPreview`.
 
 Инструкции по сборке и проверке пакета приведены в [руководстве по тестам](tests/README.md).
